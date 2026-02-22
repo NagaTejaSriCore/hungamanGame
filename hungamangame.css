@@ -1,0 +1,49 @@
+.mainheading{
+    color:rgb(213, 66, 66);
+    font-weight:bold;
+    text-align:center;
+    font-size:45px;
+}
+.container {
+    background-image:linear-gradient(white,pink);
+    padding:20px;
+    width:100vw;
+    text-align:center;
+    height:100vh;
+}
+.para{
+    color:black;
+    text-align:center;
+    font-size:30px;
+      
+}
+.para1{
+    color:blue;
+    font-size:30px;
+    
+    
+}
+
+.try{
+    color:purple;
+    font-size:30px;
+}
+.user{
+    color:crimson;
+    font-size:20px;
+    background-color:white;
+    padding:5px;
+
+}
+.button{
+    background-image:linear-gradient(rgb(94, 227, 94),rgb(228, 180, 90));
+    border-radius:20px;
+    padding:15px;
+    border-width:0px;
+    margin:20px;
+    color:white;
+    font-size:15px;
+}
+.btn{
+    margin:20px;
+}

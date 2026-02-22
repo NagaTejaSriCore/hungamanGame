@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="hungamangame.css">
+        
+    </head>
+    <body>
+        <div class="container">
+            <h1 class="mainheading">Welcome to Hungaman Game!</h1>
+            <p id="word" class="para"></p>
+            <p class="para1">Guessed letters: <span id="guessed"></span></p>
+            <p class="try">Tries left: <span id="tries"></span></p>
+
+            <input type="text" id="inputLetter" maxlength="1" class="user">
+            <p id="message" style="font-weight:bold; font-size:25px;"></p>
+            <div class="btn">
+            <button onclick="guessLetter()" class="button">Guess</button>
+            </div>
+           
+            <script src="hungamangame.js"></script>
+        </div>
+    </body>
+</html>
